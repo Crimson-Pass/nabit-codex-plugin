@@ -1,5 +1,7 @@
 # Nabit Video Recommendations 0.5.5
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-crimson-pass-nabit-codex-plugin-3cc071e3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-crimson-pass-nabit-codex-plugin-3cc071e3)
+
 Six workflow skills and 31 composable MCP tools for product management, short-form video hook matching, trend tracking, opening analysis, collections, feedback, scheduling, and credit usage — powered by [Nabit](https://nabit.ai) over remote Streamable HTTP MCP (`https://nabit.ai/mcp`) with OAuth 2.1 + PKCE. Your host agent understands the task and orchestrates the capabilities. Video production is not included.
 
 Costs use the existing Nabit product prices, credit holds, settlement, refunds, quotas, and update budgets. No separate plugin wallet or surcharge is introduced. Existing product-only links keep their original boundaries; management and paid matching require explicit workspace consent. Ordinary updates preserve authorization. Reauthorize for workspace access only when you request a capability requiring that upgrade.
